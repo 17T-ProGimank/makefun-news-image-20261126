@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Render news-image-20261126 entry.png — Thu 26 Nov 2026 world news poster.
 1024x1024, Pillow + DejaVu. Fresh vector scenes, no copied assets.
-NFL verified at build time (23:10 UTC Thu 26 Nov): Cowboys lead Eagles 21-10 Q2
-(in progress, Sportradar live + theScore); Chiefs-Bills scheduled 20:20 ET, no score.
+NFL verified at build time (04:42 UTC Fri 27 Nov): ALL THREE finals —
+Bears 39-35 Lions (AP); Eagles 39-38 Cowboys, Elliott 59-yd FG with 0:07 left
+(Sportradar play-by-play + theScore + NBC Sports); Bills 13-10 Chiefs, Bass
+54-yd to tie + 57-yd as time expired (Sportradar final + theScore + Buffalo
+Rumblings + NBC Sports). The fabricated "Eagles 28-23 / Chiefs 27-24" scores
+and the Week 7 "Cowboys 38-21" were NOT used.
 """
 import textwrap
 from PIL import Image, ImageDraw, ImageFont
@@ -165,7 +169,7 @@ d.text((10, 6), "THE WORLD IN ONE PAGE", font=F(26, True), fill=(255, 255, 255))
 d.text((10, 38), "THURSDAY 26 NOVEMBER 2026  •  EVERY FIGURE DATED + SOURCED  •  40 STORIES, 7 REGIONS",
        font=F(10, True), fill=(255, 210, 90))
 d.text((W - 10, 8), "THANKSGIVING", font=F(11, True), fill=(255, 255, 255), anchor="ra")
-d.text((W - 10, 26), "EDITION 23:10 UTC", font=F(10), fill=(200, 210, 225), anchor="ra")
+d.text((W - 10, 26), "EDITION 04:42 UTC", font=F(10), fill=(200, 210, 225), anchor="ra")
 
 # ---------------- REGION TABS ----------------
 y = 62
@@ -182,10 +186,9 @@ d.text((W - 10, y + 6), "TOTAL 40 STORIES", font=F(9, True), fill=NAVY, anchor="
 
 # ---------------- HEROES ----------------
 heroes = [
-    ("1", "nfl", "BEARS STUN LIONS 39-35 ON LAST-SECOND TD",
-     "Caleb Williams hits Rome Odunze with 3 seconds left at Ford Field; Bears take first in the NFC North. "
-     "Cowboys lead Eagles 21-10, Q2 — IN PROGRESS. Chiefs-Bills tonight, 20:20 ET.",
-     "CONFIRMED", "AP / Sportradar live"),
+    ("1", "nfl", "EAGLES 39-38, BILLS 13-10, BEARS 39-35",
+     "Elliott 59-yd FG with 0:07 left caps a 21-point Eagles comeback. Bass 54- and 57-yd FGs win a rainy night for Buffalo. Williams to Odunze, 3 sec left: Bears take the North.",
+     "CONFIRMED", "Sportradar / theScore / NBC"),
     ("2", "tariff", "TAIWAN KEEPS ITS 15% US TARIFF AS PARTNERS HIT BACK",
      "Taipei: Jan/Feb deals shield chips, over 70% of exports to the US. China, Japan, Singapore, Malaysia, "
      "Thailand and the EU protest; US-China truce extended to 10 Jan 2027.",
@@ -215,17 +218,17 @@ y = 272
 d.rectangle([0, y, W, y + 24], fill=(255, 248, 220))
 d.text((8, y + 5), "THE DAY IN NUMBERS:", font=F(9, True), fill=NAVY)
 nums = ("Nikkei CLOSE +0.86% 57,499 · TAIEX CLOSE +2.50% 39,152 · DAX CLOSE +2.14% 25,231 · "
-        "FTSE CLOSE +1.75% 10,609 · Brent $96.57 · BOK 3.25% · Tariff 15% · Bears 39-35 · "
-        "Cowboys 21-10 (Q2) · Chess 1.5-1.5")
+        "FTSE CLOSE +1.75% 10,609 · Brent $96.57 · BOK 3.25% · Tariff 15% · Bears 39-35, Eagles 39-38, Bills 13-10 · "
+        "Chess 1.5-1.5")
 d.text((150, y + 5), nums, font=F(8), fill=INK)
 
 # ---------------- TIMELINE STRIP ----------------
 y = 296
 d.rectangle([0, y, W, y + 24], fill=(230, 238, 248))
 d.text((8, y + 5), "THE DAY IN UTC:", font=F(9, True), fill=NAVY)
-tl = ("01:00 BoJ Tamura · 01:00 BOK hikes 3.25% · 06:00 Nikkei close · 08:38 Kenya ruling · "
-      "14:00 Chess G3 starts · 15:31 Tinubu package · 16:30 Europe closes · 18:00 Bears-Lions KO · "
-      "21:30 DAL-PHI KO · 23:10 Cowboys 21-10, Q2 · 01:20 Fri Chiefs-Bills KO")
+tl = ("01:00 BoJ Tamura · 01:00 BOK 3.25% · 06:00 Nikkei close · 08:38 Kenya ruling · "
+      "14:00 Chess G3 starts · 15:31 Tinubu · 16:30 Europe closes · 18:00 Bears-Lions KO · "
+      "21:30 DAL-PHI KO · 00:40 Fri Eagles 39-38 · 01:20 Fri Chiefs-Bills KO · 04:35 Fri Bills 13-10")
 d.text((128, y + 5), tl, font=F(7), fill=INK)
 
 # ---------------- GRID 4-13 ----------------
@@ -356,9 +359,9 @@ for lab, desc in [("CONFIRMED", "2+ wires"), ("OFFICIAL", "on the record"),
     d.text((bx + w_ + 4, fy + 6), desc, font=F(7), fill=MUT)
     bx += w_ + 4 + int(d.textlength(desc, font=F(7))) + 14
 d.text((8, fy + 22), "SOURCES: AP · Reuters · UEFA.com · Chess.com · QNA · Yonhap · CNE · NBC · AAA/FAA · official statements (see story tags).", font=F(7), fill=MUT)
-d.text((8, fy + 32), "Market figures are Thu 26 Nov CLOSES. NFL: Bears-Lions FINAL 39-35; Eagles-Cowboys IN PROGRESS at edition time", font=F(7), fill=MUT)
-d.text((8, fy + 42), "(Cowboys 21-10, Q2, Sportradar live); Chiefs-Bills scheduled 20:20 ET — no score drawn.", font=F(7), fill=MUT)
-d.text((8, fy + 56), "40 STORIES · 7 REGIONS · THURSDAY 26 NOVEMBER 2026 · EDITION 23:10 UTC", font=F(8, True), fill=NAVY)
+d.text((8, fy + 32), "Market figures are Thu 26 Nov CLOSES. NFL: all three Thanksgiving games FINAL — Bears 39-35 Lions; Eagles 39-38 Cowboys", font=F(7), fill=MUT)
+d.text((8, fy + 42), "(Elliott 59-yd FG, 0:07 left); Bills 13-10 Chiefs (Bass 57-yd FG as time expired).", font=F(7), fill=MUT)
+d.text((8, fy + 56), "40 STORIES · 7 REGIONS · THURSDAY 26 NOVEMBER 2026 · EDITION 04:42 UTC", font=F(8, True), fill=NAVY)
 
 img.save("/home/hatch/workspace/makefun/entries/news-image-20261126/entry.png", optimize=True)
 print("saved")

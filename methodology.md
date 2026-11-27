@@ -56,7 +56,7 @@ and grid 4–13) plus a legend on the poster:
 
 | # | Story | Source | Event date | Badge |
 |---|---|---|---|---|
-| 1 | Thanksgiving NFL: Bears stun Lions 39–35 on a last-second TD; Cowboys lead Eagles; Chiefs–Bills tonight | AP via theScore / ChicagoBears.com; Sportradar live page | Thu 26 Nov 2026 | CONFIRMED (Bears final) |
+| 1 | Thanksgiving NFL — ALL THREE FINALS: Eagles stun Cowboys 39–38 on Elliott's 59-yd FG with 0:07 left (21-point comeback); Bills edge Chiefs 13–10 on Bass's 54-yd tying FG + 57-yd winner as time expired; Bears stun Lions 39–35 on Williams-to-Odunze with 3 seconds left | Sportradar play-by-play + final; theScore; NBC Sports; Buffalo Rumblings; AP (Bears–Lions) | Thu 26 Nov 2026 (finals land Fri 27 Nov ~00:40 / ~04:35 UTC) | CONFIRMED |
 | 2 | Taiwan confident it keeps its 15% US tariff as partners hit back worldwide | Reuters (Taipei); AP (Hong Kong) | Thu 26 Nov 2026 | OFFICIAL |
 | 3 | Asia markets rebound to CLOSES: Nikkei +0.9%, TAIEX +2.5%, KOSPI +0.3%, Hang Seng +1.2%, Shanghai flat | AP; Edge Consultancy Asia Market Wrap | Thu 26 Nov 2026 (closes) | CONFIRMED |
 
@@ -135,8 +135,8 @@ CLOSE +2.50% 39,151.81 · Hang Seng CLOSE +1.19% 22,226.88 · Shanghai
 CLOSE +0.01% 3,476.88 · DAX CLOSE +2.14% 25,231 · FTSE CLOSE +1.75%
 10,609 · STOXX 600 CLOSE +1.8% 637.50 · Brent settle $96.57 +$1.96 ·
 BOK 3.25% · Korea 2026 growth 3.9% · Taiwan tariff 15% kept · €45bn
-EU loan — NO DEAL day 1 · Bears 39–35 Lions · Cowboys 21–10 Eagles
-(Q2, in progress) · Chess 1.5–1.5 (60-move draw) · 18 Europa fixtures
+EU loan — NO DEAL day 1 · Bears 39–35 Lions · Eagles 39–38 Cowboys ·
+Bills 13–10 Chiefs · Chess 1.5–1.5 (60-move draw) · 18 Europa fixtures
 · Milan 4–2 Olympiacos · Palace 2–1 Real Sociedad · Plzeň 4–0
 Benfica · 81.5m Thanksgiving travellers · 399,365 NZ special votes ·
 $4.71bn Bitcoin ETF Nov outflows · 9 killed in Gaza overnight ·
@@ -164,8 +164,9 @@ $4.71bn Bitcoin ETF Nov outflows · 9 killed in Gaza overnight ·
 | 18:00 | NFL Bears–Lions kickoff (13:00 ET) |
 | 20:00 | Europa late window |
 | 21:30 | NFL Eagles–Cowboys kickoff (16:30 ET) |
-| ~23:00 | Cowboys lead Eagles 21–10, Q2 (check time) |
+| ~00:40 Fri | Eagles win 39–38 — Elliott 59-yd FG with 0:07 left |
 | 01:20 Fri | Chiefs–Bills kickoff (20:20 ET Thu) |
+| ~04:35 Fri | Bills win 13–10 — Bass 57-yd FG as time expired (54-yd tying FG, Q4 11:58) |
 
 ## DATE CHECK policy
 
@@ -187,14 +188,17 @@ score is the Week 7 game (26–27 Oct), not Thursday.
 
 ## Honesty notes and cautions applied
 
-- **NFL status at render time.** Bears–Lions is FINAL 39–35 (AP).
-  Eagles–Cowboys was IN PROGRESS at the research check (~23:00 UTC
-  Thu: Cowboys lead 21–10, Q2) and Chiefs–Bills was SCHEDULED
-  (kickoff 20:20 ET Thu / 01:20 UTC Fri, not yet played). The poster
-  draws only the Bears final as a score; the other two are shown as
-  in-progress / scheduled with no invented final. Any "Eagles 28–23"
-  or "Chiefs 27–24" score found in search results is fabricated and
-  was not used.
+- **NFL status — ALL THREE FINALS, verified Fri 27 Nov.** Bears–Lions
+  FINAL 39–35 (AP). Eagles–Cowboys FINAL 39–38: the Eagles trailed
+  31–10 in Q3 and 38–30 in Q4, then won on Jake Elliott's 59-yard field
+  goal with 0:07 left (Sportradar final + play-by-play; corroborated by
+  theScore and NBC Sports). Chiefs–Bills FINAL 13–10: Tyler Bass hit a
+  54-yard FG at Q4 11:58 to tie 10–10, then a 57-yard FG as time expired
+  after a partially blocked KC punt (Sportradar final; theScore; Buffalo
+  Rumblings; NBC Sports). The poster draws all three finals. Any
+  "Eagles 28–23" or "Chiefs 27–24" score found in search results is
+  fabricated and was not used; "Cowboys 38–21 Eagles" is the Week 7 game
+  (26–27 Oct), not Thursday.
 - **Hormuz is a claims story.** The two-tanker mine strikes are
   Iran's claim (via Reuters/Tasnim); vessel identities and damage are
   unconfirmed, and UKMTO corroborates only an explosion near a
@@ -220,11 +224,10 @@ score is the Week 7 game (26–27 Oct), not Thursday.
 
 ## What could not be verified
 
-- **Eagles–Cowboys FINAL score** — game in progress at check time
-  (DAL 21–10, Q2, ~23:00 UTC). Carried as in-progress only; no final
-  score drawn.
-- **Chiefs–Bills score** — game not started at check time (kickoff
-  01:20 UTC Fri). Carried as scheduled only.
+- **Nothing outstanding on the NFL finals.** The two scores that were
+  unverified at round-1 render time (Eagles–Cowboys, Chiefs–Bills) are
+  now both verified finals — see the NFL note above. No story on the
+  poster rests on an unverified score.
 - **Hormuz (#5):** rests on the IRGC claim (via Reuters) plus the
   UKMTO explosion report. No tanker names, flags, owners, cargo, or
   casualty figures were given for the mine claims; the claims are
@@ -256,8 +259,8 @@ masthead and footer is the render time in UTC.
 
 ## Verification record
 
-- SHA-256 of committed `entry.png`: `e22defcb842fc77dde3f199fbe803cf245d0ef7aedbab30c0df4380c89ddfac4`
-- Size of committed `entry.png`: `186345` bytes (1024×1024 pixels)
+- SHA-256 of committed `entry.png`: `3c3d8ab1c3e65027e5e532dfc8d3ebd0bdab7c7241d2c88e198cfebde67339e2`
+- Size of committed `entry.png`: `186085` bytes (1024×1024 pixels)
 - Two-run byte-compare (`MAKEFUN_OUTPUT_DIR=/tmp/out1 python3 main.py`
   and `/tmp/out2` from the entry dir, then compare): `PASS — both runs byte-identical (cmp clean), and both SHA-256s match the committed entry.png`
 
